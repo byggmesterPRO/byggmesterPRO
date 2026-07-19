@@ -12,21 +12,16 @@
 
 ### What I do
 
-I develop **AI and robotics**, and build production platforms for real businesses: e-commerce, admin dashboards, booking systems and internal tools. Most of that work lives in private repos, so what you see here is the tip of the iceberg.
+I develop **AI and robotics**, and build production web platforms: e-commerce, admin dashboards, booking systems and internal tools.
 
 My daily stack is **TypeScript end-to-end**: Next.js (App Router, Server Components), React, Bun, Supabase/Firebase and PostgreSQL, deployed to VPS or the edge. I started out writing Python (Discord bots, automation and odd little tools) and I still reach for it when it's the right hammer.
 
-- 🔭 **Currently building**: AI and robotics projects, plus a webshop for a Norwegian game & wild-food retailer
-- 🌱 **Currently exploring**: agentic AI workflows and LLM-powered products
+### Interests
+
+- 🤖 **AI and robotics**: agentic workflows, LLM-powered products, and making machines do useful things
+- 🕸️ **The full stack**: type-safe from database to UI, with real attention to design and detail
+- ⚡ **Shipping**: small teams, fast iterations, products that actually reach users
 - 💬 **Ask me about**: Next.js, Supabase, shipping fast without breaking things
-
-### Featured projects
-
-| Project | What it is | Built with |
-|---|---|---|
-| [bruktbiler](https://github.com/byggmesterPRO/bruktbiler) | Premium used-car marketplace app for LB Phone (FiveM): buying, selling, consignment and auctions | TypeScript, Lua |
-| [RettsSystem](https://github.com/byggmesterPRO/RettsSystem) | CourtBot, a full virtual court system for Discord: cases, evidence, judges and HTML case exports | Python, discord.py |
-| [ROM-Generator](https://github.com/byggmesterPRO/ROM-Generator) | Generates ROM logic from arbitrary math equations. A weird idea that actually works | Python |
 
 ### Stack
 
