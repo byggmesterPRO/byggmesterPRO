@@ -1,7 +1,7 @@
 <h1 align="center">Einar Holt</h1>
 
 <p align="center">
-  Full-stack developer from Norway 🇳🇴 &nbsp;·&nbsp; Founder of <a href="https://tenki.no"><b>tenki</b></a>
+  Full-stack developer from Norway 🇳🇴
 </p>
 
 <p align="center">
@@ -12,11 +12,11 @@
 
 ### What I do
 
-I develop **AI and robotics** at **[tenki](https://tenki.no)**, and build production platforms for real businesses: e-commerce, admin dashboards, booking systems and internal tools. Most of that work lives in private client repos, so what you see here is the tip of the iceberg.
+I develop **AI and robotics**, and build production platforms for real businesses: e-commerce, admin dashboards, booking systems and internal tools. Most of that work lives in private repos, so what you see here is the tip of the iceberg.
 
 My daily stack is **TypeScript end-to-end**: Next.js (App Router, Server Components), React, Bun, Supabase/Firebase and PostgreSQL, deployed to VPS or the edge. I started out writing Python (Discord bots, automation and odd little tools) and I still reach for it when it's the right hammer.
 
-- 🔭 **Currently building**: AI and robotics projects under tenki, plus a webshop for a Norwegian game & wild-food retailer
+- 🔭 **Currently building**: AI and robotics projects, plus a webshop for a Norwegian game & wild-food retailer
 - 🌱 **Currently exploring**: agentic AI workflows and LLM-powered products
 - 💬 **Ask me about**: Next.js, Supabase, shipping fast without breaking things
 
@@ -24,7 +24,6 @@ My daily stack is **TypeScript end-to-end**: Next.js (App Router, Server Compone
 
 | Project | What it is | Built with |
 |---|---|---|
-| [tenki.no](https://github.com/byggmesterPRO/tenki-ai-consultancy) | The tenki website: server-rendered with a full blog CMS and admin panel | Next.js 15, Firebase, NextAuth v5, Tailwind v4 |
 | [bruktbiler](https://github.com/byggmesterPRO/bruktbiler) | Premium used-car marketplace app for LB Phone (FiveM): buying, selling, consignment and auctions | TypeScript, Lua |
 | [RettsSystem](https://github.com/byggmesterPRO/RettsSystem) | CourtBot, a full virtual court system for Discord: cases, evidence, judges and HTML case exports | Python, discord.py |
 | [ROM-Generator](https://github.com/byggmesterPRO/ROM-Generator) | Generates ROM logic from arbitrary math equations. A weird idea that actually works | Python |
@@ -42,10 +41,4 @@ My daily stack is **TypeScript end-to-end**: Next.js (App Router, Server Compone
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-</p>
-
----
-
-<p align="center">
-  🌐 <a href="https://tenki.no">tenki.no</a>
 </p>
