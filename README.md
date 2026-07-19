@@ -5,29 +5,29 @@
 </p>
 
 <p align="center">
-  I design, build and ship complete web platforms — from database schema to pixel-polished frontend.
+  I design, build and ship complete web platforms, from database schema to pixel-polished frontend.
 </p>
 
 ---
 
 ### What I do
 
-I run **[tenki](https://tenki.no)**, an AI consultancy, and build production platforms for real businesses: e-commerce, admin dashboards, booking systems and internal tools. Most of that work lives in private client repos — what you see here is the tip of the iceberg.
+I develop **AI and robotics** at **[tenki](https://tenki.no)**, and build production platforms for real businesses: e-commerce, admin dashboards, booking systems and internal tools. Most of that work lives in private client repos, so what you see here is the tip of the iceberg.
 
-My daily stack is **TypeScript end-to-end**: Next.js (App Router, Server Components), React, Bun, Supabase/Firebase and PostgreSQL, deployed to VPS or the edge. I started out writing Python — Discord bots, automation and odd little tools — and I still reach for it when it's the right hammer.
+My daily stack is **TypeScript end-to-end**: Next.js (App Router, Server Components), React, Bun, Supabase/Firebase and PostgreSQL, deployed to VPS or the edge. I started out writing Python (Discord bots, automation and odd little tools) and I still reach for it when it's the right hammer.
 
-- 🔭 **Currently building** — client platforms under tenki, and a webshop for a Norwegian game & wild-food retailer
-- 🌱 **Currently exploring** — agentic AI workflows and LLM-powered products
-- 💬 **Ask me about** — Next.js, Supabase, shipping fast without breaking things
+- 🔭 **Currently building**: AI and robotics projects under tenki, plus a webshop for a Norwegian game & wild-food retailer
+- 🌱 **Currently exploring**: agentic AI workflows and LLM-powered products
+- 💬 **Ask me about**: Next.js, Supabase, shipping fast without breaking things
 
 ### Featured projects
 
 | Project | What it is | Built with |
 |---|---|---|
-| [tenki-ai-consultancy](https://github.com/byggmesterPRO/tenki-ai-consultancy) | The site behind [tenki.no](https://tenki.no) — server-rendered marketing site with a full blog CMS and admin panel | Next.js 15, Firebase, NextAuth v5, Tailwind v4 |
-| [bruktbiler](https://github.com/byggmesterPRO/bruktbiler) | Premium used-car marketplace app for LB Phone (FiveM) — buying, selling, consignment and auctions | TypeScript, Lua |
-| [RettsSystem](https://github.com/byggmesterPRO/RettsSystem) | CourtBot — a full virtual court system for Discord: cases, evidence, judges and HTML case exports | Python, discord.py |
-| [ROM-Generator](https://github.com/byggmesterPRO/ROM-Generator) | Generates ROM logic from arbitrary math equations — a weird idea that actually works | Python |
+| [tenki.no](https://github.com/byggmesterPRO/tenki-ai-consultancy) | The tenki website: server-rendered with a full blog CMS and admin panel | Next.js 15, Firebase, NextAuth v5, Tailwind v4 |
+| [bruktbiler](https://github.com/byggmesterPRO/bruktbiler) | Premium used-car marketplace app for LB Phone (FiveM): buying, selling, consignment and auctions | TypeScript, Lua |
+| [RettsSystem](https://github.com/byggmesterPRO/RettsSystem) | CourtBot, a full virtual court system for Discord: cases, evidence, judges and HTML case exports | Python, discord.py |
+| [ROM-Generator](https://github.com/byggmesterPRO/ROM-Generator) | Generates ROM logic from arbitrary math equations. A weird idea that actually works | Python |
 
 ### Stack
 
