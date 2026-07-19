@@ -44,13 +44,6 @@ My daily stack is **TypeScript end-to-end**: Next.js (App Router, Server Compone
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
 </p>
 
-### GitHub stats
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=byggmesterPRO&show_icons=true&theme=transparent&hide_border=true&count_private=true" alt="GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=byggmesterPRO&layout=compact&theme=transparent&hide_border=true&langs_count=6" alt="Top languages" height="165" />
-</p>
-
 ---
 
 <p align="center">
